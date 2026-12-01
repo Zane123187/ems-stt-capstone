@@ -70,16 +70,18 @@ PYTHONPATH=src python -m ems_stt --config configs/whisper_small_uniform.json --a
 
 To use another recording, change both `--audio` and `--audio-id`:
 
-| Audio ID | WAV path |
-|---|---|
-| `sample_01` | `audio/original/live_recording_2026-09-14 10-09-27.353607_0.wav` |
-| `chris` | `audio/original/2026_09_14 (Chris).wav` |
-| `k` | `audio/original/2026_09_29 (K).wav` |
-| `je` | `audio/original/2026_10_02 (JE).wav` |
-| `cz` | `audio/original/2026_10_20 (CZ).wav` |
-| `dd` | `audio/original/2026_10_20 (DD).wav` |
-| `jm` | `audio/original/2026_11_11 (JM).wav` |
-| `ac` | `audio/original/2026_11_11 (AC).wav` |
+| Internal audio ID | Chart label | WAV path |
+|---|---|---|
+| `sample_01` | AW | `audio/original/live_recording_2026-09-14 10-09-27.353607_0.wav` |
+| `chris` | CM | `audio/original/2026_09_14 (Chris).wav` |
+| `k` | KP | `audio/original/2026_09_29 (K).wav` |
+| `je` | JE | `audio/original/2026_10_02 (JE).wav` |
+| `cz` | CZ | `audio/original/2026_10_20 (CZ).wav` |
+| `dd` | DD | `audio/original/2026_10_20 (DD).wav` |
+| `jm` | JM | `audio/original/2026_11_11 (JM).wav` |
+| `ac` | AC | `audio/original/2026_11_11 (AC).wav` |
+
+Chart labels match the instructor reference initials. Internal audio IDs and WAV paths remain the identifiers used by the commands and manifests.
 
 Keep both quotation marks around a WAV path. If the terminal shows `dquote>`, press **Control+C**, then paste the complete command again. The current program accepts 16 kHz mono WAV input; it stops with an explicit error for unsupported input.
 

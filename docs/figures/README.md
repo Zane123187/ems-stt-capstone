@@ -1,6 +1,6 @@
 # Capstone figures
 
-Current figures are listed first. Earlier versions and diagnostic plots are in the [historical archive](archive/README.md). All figures are copied without modifying or regenerating them.
+Current figures are listed first. Earlier versions and diagnostic plots are in the [historical archive](archive/README.md). Current chart labels use the instructor reference initials; historical figures retain their original labels.
 
 | Current chart | PNG | PDF |
 |---|---|---|
@@ -8,6 +8,19 @@ Current figures are listed first. Earlier versions and diagnostic plots are in t
 | All I/S/D errors | [Preview](isd_boxplot.png) | [Download](isd_boxplot.pdf) |
 | Important errors by recording | [Preview](important_errors_bar.png) | [Download](important_errors_bar.pdf) |
 | Important-error distributions | [Preview](important_errors_boxplot.png) | [Download](important_errors_boxplot.pdf) |
+
+## Recording labels
+
+| Internal audio ID | Chart label |
+|---|---|
+| `sample_01` | AW |
+| `chris` | CM |
+| `k` | KP |
+| `je` | JE |
+| `cz` | CZ |
+| `dd` | DD |
+| `jm` | JM |
+| `ac` | AC |
 
 ## Current settings and meaning
 
@@ -25,7 +38,7 @@ Current figures are listed first. Earlier versions and diagnostic plots are in t
 | Important errors by recording | `results/error_importance/charts/20261201T032922Z_important_errors` |
 | Important-error distributions | `results/error_importance/charts/20261201T032922Z_important_errors` |
 
-The [file manifest](figures_manifest.json) maps every local source image to its published copy and records its SHA-256 checksum. Byte-identical duplicates share one copy. Local files and their original folders remain unchanged. Historical figures are retained as historical evidence and may use older data or model settings.
+The [file manifest](figures_manifest.json) maps every local source image to its published copy and records its SHA-256 checksum. Byte-identical duplicates share one copy. Current figures were redrawn with the same input values to standardize recording labels. Transcription outputs, metrics and historical figures are unchanged. Historical figures are retained as historical evidence and may use older data or model settings.
 
 ## Generate future results
 

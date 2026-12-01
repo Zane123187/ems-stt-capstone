@@ -9,15 +9,15 @@
       "source": "results/error_importance/charts/20261201T032922Z_important_errors/important_errors_bar.pdf",
       "published": "docs/figures/important_errors_bar.pdf",
       "status": "current",
-      "bytes": 17699,
-      "sha256": "5608ce22777ef1113f475105eaee834e729abf9f980d34cd258cbb73a2f82a1c"
+      "bytes": 17960,
+      "sha256": "c1b2658c42b97f044102bb486e89b376f699135a771a7081b909ac4de57054e8"
     },
     {
       "source": "results/error_importance/charts/20261201T032922Z_important_errors/important_errors_bar.png",
       "published": "docs/figures/important_errors_bar.png",
       "status": "current",
-      "bytes": 100942,
-      "sha256": "585619e6f0d46a48b146d1ae647d18572080d1e8a73411be482f4130342002a5"
+      "bytes": 98400,
+      "sha256": "7407a3dcffbf4c4cebb08c4788f3c420cf86347a5dface50d9715483ee6e213e"
     },
     {
       "source": "results/error_importance/charts/20261201T032922Z_important_errors/important_errors_boxplot.pdf",
@@ -170,15 +170,15 @@
       "source": "results/timing/20261116T033432Z_930c315a/transcription_time.pdf",
       "published": "docs/figures/transcription_time.pdf",
       "status": "current",
-      "bytes": 19904,
-      "sha256": "804d5c385dba275c1eaa9eceec77c4e65ee820ccaec7695b709032c92565c597"
+      "bytes": 20160,
+      "sha256": "0886690d63417f14a7747ca1387c17126b802833c7cc6689f22191d79194f01e"
     },
     {
       "source": "results/timing/20261116T033432Z_930c315a/transcription_time.png",
       "published": "docs/figures/transcription_time.png",
       "status": "current",
-      "bytes": 82481,
-      "sha256": "fca1712124dc7bc7120d6065b9f586834d3eedfcd280cfcd12920e1b726b0ed0"
+      "bytes": 80278,
+      "sha256": "d8522815ddf806d23a7f6805e0d6938f7138d69fe7cb2b5ee3bbe04fb5290de3"
     },
     {
       "source": "results/timing/archive/20261018T232332Z_489492c4/transcription_time.pdf",
@@ -254,8 +254,8 @@
       "source": "docs/figures/important_errors_bar.pdf",
       "published": "docs/figures/important_errors_bar.pdf",
       "status": "current",
-      "bytes": 17699,
-      "sha256": "5608ce22777ef1113f475105eaee834e729abf9f980d34cd258cbb73a2f82a1c"
+      "bytes": 17960,
+      "sha256": "c1b2658c42b97f044102bb486e89b376f699135a771a7081b909ac4de57054e8"
     },
     {
       "source": "docs/figures/important_errors_boxplot.pdf",
@@ -264,5 +264,21 @@
       "bytes": 17892,
       "sha256": "574bddf08717df51e4b1113f237f778639ed2409c97d869710e30405e3f5c146"
     }
-  ]
+  ],
+  "current_recording_labels": {
+    "sample_01": "AW",
+    "chris": "CM",
+    "k": "KP",
+    "je": "JE",
+    "cz": "CZ",
+    "dd": "DD",
+    "jm": "JM",
+    "ac": "AC"
+  },
+  "label_update": {
+    "date": "2026-12-01",
+    "scope": "Current figures and future plot code; historical figures unchanged",
+    "basis": "Instructor reference DOCX filename initials",
+    "numeric_data": "Unchanged; no transcription or evaluation rerun"
+  }
 }

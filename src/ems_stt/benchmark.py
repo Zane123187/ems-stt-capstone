@@ -15,6 +15,8 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
+from ems_stt.recording_labels import RECORDING_LABELS
+
 ROOT = Path(__file__).resolve().parents[2]
 
 
@@ -107,7 +109,7 @@ def plot(dest):
     import matplotlib.pyplot as plt
     rows = read(dest / 'per_audio.json')
     ids = list(dict.fromkeys(r['audio_id'] for r in rows))
-    labels = {'sample_01': 'Sample 01', 'chris': 'Chris', 'k': 'K', 'je': 'JE', 'cz': 'CZ', 'dd': 'DD', 'jm': 'JM', 'ac': 'AC'}
+    labels = RECORDING_LABELS
     fig, ax = plt.subplots(figsize=(10, 6))
     for model, offset, color in [('turbo', -.18, '#2463A6'), ('small', .18, '#E58B32')]:
         data = [next(r for r in rows if r['model'] == model and r['audio_id'] == key) for key in ids]

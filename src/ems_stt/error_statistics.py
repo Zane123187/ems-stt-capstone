@@ -10,10 +10,12 @@ import uuid
 from datetime import datetime, timezone
 from pathlib import Path
 
+from ems_stt.recording_labels import RECORDING_LABELS
+
 ROOT = Path(__file__).resolve().parents[2]
 MODELS = ('whisper_turbo', 'whisper_small')
 ERRORS = (('I', 'insertions'), ('S', 'substitutions'), ('D', 'deletions'))
-LABELS = {'sample_01': 'Sample 01', 'chris': 'Chris', 'k': 'K', 'je': 'JE', 'cz': 'CZ', 'dd': 'DD', 'jm': 'JM', 'ac': 'AC'}
+LABELS = RECORDING_LABELS
 
 
 def read(path):

@@ -9,12 +9,14 @@ import statistics
 from datetime import datetime, timezone
 from pathlib import Path
 
+from ems_stt.recording_labels import RECORDING_LABELS
+
 from ems_stt.error_statistics import load_counts
 
 ROOT = Path(__file__).resolve().parents[2]
 MODELS = ('whisper_turbo', 'whisper_small')
 ERRORS = (('I', 'insertions'), ('S', 'substitutions'), ('D', 'deletions'))
-LABELS = dict(sample_01='Sample 01', chris='Chris', k='K', je='JE', cz='CZ', dd='DD', jm='JM', ac='AC')
+LABELS = RECORDING_LABELS
 STYLES = [('whisper_turbo', -.19, '#2463A6', '', 'Whisper Turbo'),
           ('whisper_small', .19, '#E58B32', '///', 'Whisper Small')]
 
