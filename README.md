@@ -42,12 +42,9 @@ capstone/
 └── requirements-lock.txt             # Existing environment package versions
 ```
 
-## Run from the project root
+## Dedicated Conda environment
 
-```bash
-conda activate /Users/elsaandannaforever/.conda/envs/ems-stt
-cd ~/Desktop/capstone
-```
+This capstone uses a dedicated Conda environment named `ems-stt`, separate from Anaconda's `base` environment and other Python projects. Transcription, evaluation, benchmarking and plotting are performed in this environment. Run the examples below from the project folder with this environment active.
 
 Original Turbo baseline:
 
@@ -92,18 +89,3 @@ All eight current Small recordings now use `configs/whisper_small_uniform.json`:
 This repository tracks the Python source, tests, decoding configurations, dependency versions, reference manifests and usage documentation. WAV recordings, source reference documents, model weights and generated experiment files stay local and are excluded by `.gitignore`. A fresh clone needs those local inputs restored before transcription or evaluation can run. Result links elsewhere in this guide refer to local files that are not included in GitHub.
 
 Existing users can keep using their current Conda environment; adding Git does not change Python packages or model files. The dependency lock records the existing environment rather than a new installation performed by this repository setup.
-
-## Commit future changes
-
-From the project folder:
-
-```bash
-git status
-git diff
-git add -- src tests configs docs references README.md requirements-lock.txt .gitignore
-git diff --cached --stat
-git commit -m "Describe the code change"
-git push
-```
-
-Review staged files before committing. Ignored data and model files remain on your computer. In VS Code, the Source Control panel can also stage, commit and push the same repository. A commit records a local version; pushing sends committed changes to the private GitHub repository.
