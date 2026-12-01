@@ -1,0 +1,268 @@
+{
+  "scope": "All PDF/PNG image files found in results and existing docs/figures at publication; other project image extensions were absent.",
+  "original_files": 37,
+  "unique_images": 33,
+  "current_image_files": 8,
+  "historical_image_files": 25,
+  "records": [
+    {
+      "source": "results/error_importance/charts/20261201T032922Z_important_errors/important_errors_bar.pdf",
+      "published": "docs/figures/important_errors_bar.pdf",
+      "status": "current",
+      "bytes": 17699,
+      "sha256": "5608ce22777ef1113f475105eaee834e729abf9f980d34cd258cbb73a2f82a1c"
+    },
+    {
+      "source": "results/error_importance/charts/20261201T032922Z_important_errors/important_errors_bar.png",
+      "published": "docs/figures/important_errors_bar.png",
+      "status": "current",
+      "bytes": 100942,
+      "sha256": "585619e6f0d46a48b146d1ae647d18572080d1e8a73411be482f4130342002a5"
+    },
+    {
+      "source": "results/error_importance/charts/20261201T032922Z_important_errors/important_errors_boxplot.pdf",
+      "published": "docs/figures/important_errors_boxplot.pdf",
+      "status": "current",
+      "bytes": 17892,
+      "sha256": "574bddf08717df51e4b1113f237f778639ed2409c97d869710e30405e3f5c146"
+    },
+    {
+      "source": "results/error_importance/charts/20261201T032922Z_important_errors/important_errors_boxplot.png",
+      "published": "docs/figures/important_errors_boxplot.png",
+      "status": "current",
+      "bytes": 109417,
+      "sha256": "0c49f8387bb0716fa54dc468e37c42185aefc75da112bbf086ff2e05c4d0686f"
+    },
+    {
+      "source": "results/error_statistics/20261103T021141Z_f95d8d58/isd_boxplot.pdf",
+      "published": "docs/figures/archive/error_statistics/20261103T021141Z_f95d8d58/isd_boxplot.pdf",
+      "status": "historical",
+      "bytes": 17078,
+      "sha256": "fed6c37c38527dc586307af1ec938cbf427756bb5f1e906b37597e4980c16c20"
+    },
+    {
+      "source": "results/error_statistics/20261103T021141Z_f95d8d58/isd_boxplot.png",
+      "published": "docs/figures/archive/error_statistics/20261103T021141Z_f95d8d58/isd_boxplot.png",
+      "status": "historical",
+      "bytes": 96298,
+      "sha256": "114a06532210f9ea0c9addb31f97f5c4a23336fdbef7add08859bc1b0d33934b"
+    },
+    {
+      "source": "results/error_statistics/20261116T034140Z_a96859b1/isd_boxplot.pdf",
+      "published": "docs/figures/isd_boxplot.pdf",
+      "status": "current",
+      "bytes": 18086,
+      "sha256": "c44e3796ec1c15384401cc59733c37378e1d6b082d0717e407f7118a4711adce"
+    },
+    {
+      "source": "results/error_statistics/20261116T034140Z_a96859b1/isd_boxplot.png",
+      "published": "docs/figures/isd_boxplot.png",
+      "status": "current",
+      "bytes": 100969,
+      "sha256": "433271c2f5853a771016c58e2eb07634f9fcb4c763e282eba93d56ecc85be7eb"
+    },
+    {
+      "source": "results/repetition_experiments/20261116T035157Z_small_ac_fallback/before_ac_integration/error_statistics/isd_boxplot.pdf",
+      "published": "docs/figures/archive/repetition_experiments/20261116T035157Z_small_ac_fallback/before_ac_integration/error_statistics/isd_boxplot.pdf",
+      "status": "historical",
+      "bytes": 17148,
+      "sha256": "af61bbaf6b42d1553deaf5b5ae311369fbaf821190c0236d5989e3824c663c35"
+    },
+    {
+      "source": "results/repetition_experiments/20261116T035157Z_small_ac_fallback/before_ac_integration/error_statistics/isd_boxplot.png",
+      "published": "docs/figures/archive/repetition_experiments/20261116T035157Z_small_ac_fallback/before_ac_integration/error_statistics/isd_boxplot.png",
+      "status": "historical",
+      "bytes": 83978,
+      "sha256": "68380ef90a82a009404446ae01ba9a2f3d4ad27fdd6beb981dd053813aee4109"
+    },
+    {
+      "source": "results/repetition_experiments/20261116T035157Z_small_ac_fallback/before_ac_integration/timing/transcription_time.pdf",
+      "published": "docs/figures/archive/repetition_experiments/20261116T035157Z_small_ac_fallback/before_ac_integration/timing/transcription_time.pdf",
+      "status": "historical",
+      "bytes": 19661,
+      "sha256": "a72c1f94b0be298521427db60dba74aff149ded3bd39512b8dd507508e3154e2"
+    },
+    {
+      "source": "results/repetition_experiments/20261116T035157Z_small_ac_fallback/before_ac_integration/timing/transcription_time.png",
+      "published": "docs/figures/archive/repetition_experiments/20261116T035157Z_small_ac_fallback/before_ac_integration/timing/transcription_time.png",
+      "status": "historical",
+      "bytes": 82037,
+      "sha256": "44dfe36c1f35e0e05598b6c5379e272875fbd9f79645a3a32aaeb69f2d29fc05"
+    },
+    {
+      "source": "results/repetition_experiments/20261121T194738Z_small_ac_speed/time_breakdown.png",
+      "published": "docs/figures/archive/repetition_experiments/20261121T194738Z_small_ac_speed/time_breakdown.png",
+      "status": "historical",
+      "bytes": 58740,
+      "sha256": "0eeca3f00321d53a3f7c18a1a2259530a47cc33ff9d3b6fdf1b6bd289502b083"
+    },
+    {
+      "source": "results/repetition_experiments/20261121T205441Z_ac_fast_selected/before_update/statistics/isd_boxplot.pdf",
+      "published": "docs/figures/archive/repetition_experiments/20261121T205441Z_ac_fast_selected/before_update/statistics/isd_boxplot.pdf",
+      "status": "historical",
+      "bytes": 18460,
+      "sha256": "df22b85d9cc3624ffa36b9c5c23f1a5767a412fa5bd1f4100fcd6f97432ba262"
+    },
+    {
+      "source": "results/repetition_experiments/20261121T205441Z_ac_fast_selected/before_update/statistics/isd_boxplot.png",
+      "published": "docs/figures/archive/repetition_experiments/20261121T205441Z_ac_fast_selected/before_update/statistics/isd_boxplot.png",
+      "status": "historical",
+      "bytes": 102170,
+      "sha256": "322d86beacbd3068d4e57147bd2d9539ff873de1dc95730fa3b9cb495fefbee1"
+    },
+    {
+      "source": "results/repetition_experiments/20261121T205441Z_ac_fast_selected/before_update/timing/transcription_time.pdf",
+      "published": "docs/figures/archive/repetition_experiments/20261121T205441Z_ac_fast_selected/before_update/timing/transcription_time.pdf",
+      "status": "historical",
+      "bytes": 19888,
+      "sha256": "63d7680a73f78df750774e45c38b2d6c16e7be35f724a86b30d55e5077ae34b0"
+    },
+    {
+      "source": "results/repetition_experiments/20261121T205441Z_ac_fast_selected/before_update/timing/transcription_time.png",
+      "published": "docs/figures/archive/repetition_experiments/20261121T205441Z_ac_fast_selected/before_update/timing/transcription_time.png",
+      "status": "historical",
+      "bytes": 84895,
+      "sha256": "7d272a96ac6f909515dd7284563efe9bbac1b2be15b88c3d45314242fea208e7"
+    },
+    {
+      "source": "results/repetition_experiments/20261121T205441Z_ac_fast_selected/statistics/isd_boxplot.pdf",
+      "published": "docs/figures/archive/repetition_experiments/20261121T205441Z_ac_fast_selected/statistics/isd_boxplot.pdf",
+      "status": "historical",
+      "bytes": 17103,
+      "sha256": "9a10a6bb8a561aad006355d61c64a532534bca4d3cc35e3a284ef1da2b185a3a"
+    },
+    {
+      "source": "results/repetition_experiments/20261121T205441Z_ac_fast_selected/statistics/isd_boxplot.png",
+      "published": "docs/figures/archive/repetition_experiments/20261121T205441Z_ac_fast_selected/statistics/isd_boxplot.png",
+      "status": "historical",
+      "bytes": 99167,
+      "sha256": "fa95e4255016e4be287df2cd96526fabf8207fd27ba5fd57cd73a8741fb8daeb"
+    },
+    {
+      "source": "results/timing/20261026T160044Z_e494ad8c/transcription_time.pdf",
+      "published": "docs/figures/archive/timing/20261026T160044Z_e494ad8c/transcription_time.pdf",
+      "status": "historical",
+      "bytes": 18018,
+      "sha256": "c87f5dcbd40cc5da9ae901ce7fbc7e4bc37abb115d88c02ad767a892c9178391"
+    },
+    {
+      "source": "results/timing/20261026T160044Z_e494ad8c/transcription_time.png",
+      "published": "docs/figures/archive/timing/20261026T160044Z_e494ad8c/transcription_time.png",
+      "status": "historical",
+      "bytes": 72365,
+      "sha256": "e2b2d9e51371191ad435ad5dd165c2bfc26909e03383cb4a000936277f0c087d"
+    },
+    {
+      "source": "results/timing/20261103T015450Z_06041ced/transcription_time.pdf",
+      "published": "docs/figures/archive/timing/20261026T160044Z_e494ad8c/transcription_time.pdf",
+      "status": "historical",
+      "bytes": 18018,
+      "sha256": "c87f5dcbd40cc5da9ae901ce7fbc7e4bc37abb115d88c02ad767a892c9178391"
+    },
+    {
+      "source": "results/timing/20261103T015450Z_06041ced/transcription_time.png",
+      "published": "docs/figures/archive/timing/20261026T160044Z_e494ad8c/transcription_time.png",
+      "status": "historical",
+      "bytes": 72365,
+      "sha256": "e2b2d9e51371191ad435ad5dd165c2bfc26909e03383cb4a000936277f0c087d"
+    },
+    {
+      "source": "results/timing/20261116T033432Z_930c315a/transcription_time.pdf",
+      "published": "docs/figures/transcription_time.pdf",
+      "status": "current",
+      "bytes": 19904,
+      "sha256": "804d5c385dba275c1eaa9eceec77c4e65ee820ccaec7695b709032c92565c597"
+    },
+    {
+      "source": "results/timing/20261116T033432Z_930c315a/transcription_time.png",
+      "published": "docs/figures/transcription_time.png",
+      "status": "current",
+      "bytes": 82481,
+      "sha256": "fca1712124dc7bc7120d6065b9f586834d3eedfcd280cfcd12920e1b726b0ed0"
+    },
+    {
+      "source": "results/timing/archive/20261018T232332Z_489492c4/transcription_time.pdf",
+      "published": "docs/figures/archive/timing/archive/20261018T232332Z_489492c4/transcription_time.pdf",
+      "status": "historical",
+      "bytes": 16794,
+      "sha256": "3d2f81c87343ec913eb57069d625f2f1186b7635abf075bc3c76f7ced18e5703"
+    },
+    {
+      "source": "results/timing/archive/20261018T232332Z_489492c4/transcription_time.png",
+      "published": "docs/figures/archive/timing/archive/20261018T232332Z_489492c4/transcription_time.png",
+      "status": "historical",
+      "bytes": 63329,
+      "sha256": "e1bc54e497b5d43bca926e175780ce957ae6473f7d4af6ce98d28c418978280c"
+    },
+    {
+      "source": "results/timing/archive/20261026T160044Z_e494ad8c_charts/transcription_time.pdf",
+      "published": "docs/figures/archive/timing/archive/20261026T160044Z_e494ad8c_charts/transcription_time.pdf",
+      "status": "historical",
+      "bytes": 18047,
+      "sha256": "1a3869455c141bb397fd7750a3040ea31573756f0981faa6ec2a2e706a19229b"
+    },
+    {
+      "source": "results/timing/archive/20261026T160044Z_e494ad8c_charts/transcription_time.png",
+      "published": "docs/figures/archive/timing/archive/20261026T160044Z_e494ad8c_charts/transcription_time.png",
+      "status": "historical",
+      "bytes": 72281,
+      "sha256": "ac9dc22dc67a797bca4936b8d09cd783875caee13437ea79e0c1716651a636be"
+    },
+    {
+      "source": "results/unified_small/20261123T185639Z_uniform_small/before_update/statistics/isd_boxplot.pdf",
+      "published": "docs/figures/archive/unified_small/20261123T185639Z_uniform_small/before_update/statistics/isd_boxplot.pdf",
+      "status": "historical",
+      "bytes": 18649,
+      "sha256": "005b9859d51951c7755713632f170c8822fddb4dc34c5b2d246bcfad6399be16"
+    },
+    {
+      "source": "results/unified_small/20261123T185639Z_uniform_small/before_update/statistics/isd_boxplot.png",
+      "published": "docs/figures/archive/unified_small/20261123T185639Z_uniform_small/before_update/statistics/isd_boxplot.png",
+      "status": "historical",
+      "bytes": 102845,
+      "sha256": "2f5b3690b4bd1cac55a9e7f6ce0d0470ca3f2dd2a1b7b31e568544627d485f72"
+    },
+    {
+      "source": "results/unified_small/20261123T185639Z_uniform_small/before_update/timing/transcription_time.pdf",
+      "published": "docs/figures/archive/unified_small/20261123T185639Z_uniform_small/before_update/timing/transcription_time.pdf",
+      "status": "historical",
+      "bytes": 19886,
+      "sha256": "1a9b504e98d7bfedd00c8e0c901bb339cce12f39fc7af8b80820c7f3dd8187ce"
+    },
+    {
+      "source": "results/unified_small/20261123T185639Z_uniform_small/before_update/timing/transcription_time.png",
+      "published": "docs/figures/archive/unified_small/20261123T185639Z_uniform_small/before_update/timing/transcription_time.png",
+      "status": "historical",
+      "bytes": 85115,
+      "sha256": "35eae9b7cd7e001999dac748a061f6457d0cc4424f8083da29ada78159ac196b"
+    },
+    {
+      "source": "results/unified_small/20261123T185639Z_uniform_small/statistics/isd_boxplot.pdf",
+      "published": "docs/figures/archive/unified_small/20261123T185639Z_uniform_small/statistics/isd_boxplot.pdf",
+      "status": "historical",
+      "bytes": 17106,
+      "sha256": "75269153f437977bfdc582397e614f4c0373d6b7ce6d191625c3c3f0039f39ca"
+    },
+    {
+      "source": "results/unified_small/20261123T185639Z_uniform_small/statistics/isd_boxplot.png",
+      "published": "docs/figures/archive/unified_small/20261123T185639Z_uniform_small/statistics/isd_boxplot.png",
+      "status": "historical",
+      "bytes": 98645,
+      "sha256": "f8c402d080edc9b3a811e2ebf6d9ec8f35f913ca32ed8fed12797c143d2290e7"
+    },
+    {
+      "source": "docs/figures/important_errors_bar.pdf",
+      "published": "docs/figures/important_errors_bar.pdf",
+      "status": "current",
+      "bytes": 17699,
+      "sha256": "5608ce22777ef1113f475105eaee834e729abf9f980d34cd258cbb73a2f82a1c"
+    },
+    {
+      "source": "docs/figures/important_errors_boxplot.pdf",
+      "published": "docs/figures/important_errors_boxplot.pdf",
+      "status": "current",
+      "bytes": 17892,
+      "sha256": "574bddf08717df51e4b1113f237f778639ed2409c97d869710e30405e3f5c146"
+    }
+  ]
+}

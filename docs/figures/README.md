@@ -1,24 +1,38 @@
-# Important-error figures
+# Capstone figures
 
-- [Bar chart](important_errors_bar.pdf): important I + S + D counts for each recording and model.
-- [Boxplot](important_errors_boxplot.pdf): total important errors and separate I/S/D distributions across eight recordings. Small uses diagonal hatching. Each dot represents one recording.
+Current figures are listed first. Earlier versions and diagnostic plots are in the [historical archive](archive/README.md). All figures are copied without modifying or regenerating them.
 
-I = insertions, S = substitutions, D = deletions. Counts are word-level edits labelled important, rather than distinct clinical incidents. Importance labels follow whether an error clearly changes meaning or could mislead EMS personnel; they have not been independently checked against audio or clinically validated.
+| Current chart | PNG | PDF |
+|---|---|---|
+| Transcription time | [Preview](transcription_time.png) | [Download](transcription_time.pdf) |
+| All I/S/D errors | [Preview](isd_boxplot.png) | [Download](isd_boxplot.pdf) |
+| Important errors by recording | [Preview](important_errors_bar.png) | [Download](important_errors_bar.pdf) |
+| Important-error distributions | [Preview](important_errors_boxplot.png) | [Download](important_errors_boxplot.pdf) |
 
-## Source and model settings
+## Current settings and meaning
 
-These PDFs are unchanged copies of the selected local snapshot `results/error_importance/charts/20261201T032922Z_important_errors/`, generated on November 30, 2026 (America/New_York).
+- Turbo uses [no_previous_text](../../configs/whisper_turbo_repetition_fix.json). Small uses [uniform_skip_zero](../../configs/whisper_small_uniform.json) for all eight recordings. Small uses diagonal hatching. These descriptions apply to the current figures, not every historical experiment.
+- The timing bars show the median of three measured transcription runs per recording. Model loading, warm-up and file I/O are excluded.
+- I = insertions, S = substitutions, D = deletions. The I/S/D boxplot includes all word errors; the two important-error charts include only edits labelled important.
+- Boxplot dots represent recording-level observations. Counts are word-level edits rather than distinct clinical incidents. Importance labels follow clear changes in meaning or potential EMS misunderstanding and have not received independent audio or clinical validation.
 
-- Whisper Turbo: [configuration](../../configs/whisper_turbo_repetition_fix.json), profile `no_previous_text`; previous-text conditioning disabled.
-- Whisper Small: [configuration](../../configs/whisper_small_uniform.json), profile `uniform_skip_zero`; temperature fallback `[0.2, 0.4, 0.6, 0.8, 1.0]` and previous-text conditioning enabled for all recordings.
-- Both use the current numeric-normalized WER alignment and the existing importance classifications.
+## Source snapshots
 
-## Generate updated figures
+| Current chart | Local source folder |
+|---|---|
+| Transcription time | `results/timing/20261116T033432Z_930c315a` |
+| All I/S/D errors | `results/error_statistics/20261116T034140Z_a96859b1` |
+| Important errors by recording | `results/error_importance/charts/20261201T032922Z_important_errors` |
+| Important-error distributions | `results/error_importance/charts/20261201T032922Z_important_errors` |
 
-Activate the project Python environment, then run from the repository root:
+The [file manifest](figures_manifest.json) maps every local source image to its published copy and records its SHA-256 checksum. Byte-identical duplicates share one copy. Local files and their original folders remain unchanged. Historical figures are retained as historical evidence and may use older data or model settings.
+
+## Generate future results
+
+See the [workflow](../workflow.md). The reusable [important-error plotting script](../../src/ems_stt/importance_statistics.py) can be run from the repository root after activating the project environment:
 
 ```bash
 PYTHONPATH=src python -m ems_stt.importance_statistics
 ```
 
-The [plotting script](../../src/ems_stt/importance_statistics.py) checks classification counts against the selected WER results and creates a new local chart folder. It does not transcribe recordings or change labels. Local current evaluations and importance classifications are required; they are ignored by Git and must be restored separately after cloning. Updating those local results does not automatically replace the published PDFs in this folder.
+Reproduction requires the local evaluations and importance classifications, which are excluded from Git. Updated local results do not automatically replace the published figure copies. Recordings, reference documents, model weights and raw transcripts remain local.
