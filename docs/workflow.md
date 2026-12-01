@@ -57,3 +57,13 @@ PYTHONPATH=src python -m ems_stt.benchmark --plot-only results/timing/20261116T0
 ## Uniform Small update
 
 All eight current Small recordings now use `configs/whisper_small_uniform.json`: temperature `[0.2, 0.4, 0.6, 0.8, 1.0]`, previous-text conditioning enabled. Original baseline and AC-only configs/results remain historical. Turbo is unchanged.
+
+## Important-error charts
+
+Use the existing importance classifications and current selected evaluations:
+
+```bash
+PYTHONPATH=src python -m ems_stt.importance_statistics
+```
+
+This creates a new folder under `results/error_importance/charts/` with bar and box plots in PNG/PDF, counts and AVG/SD/median tables. It checks the classifications against the selected WER counts, and stops if they are stale. It does not transcribe audio or change labels. To redraw a saved snapshot, use `--plot-only results/error_importance/charts/<run_id>`.
