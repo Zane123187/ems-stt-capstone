@@ -1,0 +1,7 @@
+{
+  "model": "turbo",
+  "language": null,
+  "threads": 4,
+  "condition_on_previous_text": false,
+  "profile": "no_previous_text"
+}

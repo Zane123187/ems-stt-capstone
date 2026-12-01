@@ -1,0 +1,37 @@
+# Local recordings, reference documents, model weights and generated output
+/audio/
+/models/
+/outputs/
+/results/
+/references/transcripts/
+
+# Local editor settings and generated run inventories
+/.vscode/
+/docs/archive/
+/docs/*.json
+/docs/reorganization.md
+/docs/profile_organization.md
+/docs/current_evaluation_layout.md
+
+# Environments, Python caches and build output
+/.venv/
+/venv/
+/.envs/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+/build/
+/dist/
+
+# Local settings and credentials
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key

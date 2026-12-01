@@ -1,0 +1,43 @@
+{
+  "items": [
+    {
+      "audio_id": "sample_01",
+      "audio_path": "audio/original/live_recording_2026-09-14 10-09-27.353607_0.wav",
+      "input_sha256": "63a3f108e719e6c9408d8b901a88f4dff87a7c83639d47c7f9bf5f56518dc05e",
+      "hypothesis": "outputs/whisper_small/archive/sample_01/20261011T003048Z_40d69008/transcript.json",
+      "reference": "references/transcripts/2026_09_14 (AW).docx",
+      "reference_version": "teacher_docx_v1",
+      "reviewed": true,
+      "reviewer": "Instructor (source supplied by user)",
+      "review_method": "Instructor-provided transcript; body text extracted from DOCX without rewriting; not independently audio-reviewed by the assistant.",
+      "reference_sha256": "213a72605c417fd3de516a6826e6692d72414cd3e57022f8f126bd0bbbe76f20",
+      "reference_scope": "confirmed"
+    },
+    {
+      "audio_id": "chris",
+      "audio_path": "audio/original/2026_09_14 (Chris).wav",
+      "input_sha256": "c8ffaecb8734f049b26bfaf272f5898365728848c6a7375e6d160cbc1905142c",
+      "hypothesis": "outputs/whisper_small/archive/chris/20261011T003054Z_1be29009/transcript.json",
+      "reference": "references/transcripts/2026_09_14 (CM).docx",
+      "reference_version": "teacher_docx_user_corrected_v4",
+      "reviewed": true,
+      "reviewer": "Instructor source with user corrections and approval",
+      "review_method": "Instructor-provided DOCX revised by user; user explicitly requested accepting this revision and removing the reference-scope flag. Confirmation is based on user approval, not independent audio review by the assistant.",
+      "reference_sha256": "93d75b1e53dfe76c877a52edd24f282a554ee290ee6e3ecda9f02b965ac4e31f",
+      "reference_scope": "confirmed"
+    },
+    {
+      "audio_id": "k",
+      "audio_path": "audio/original/2026_09_29 (K).wav",
+      "input_sha256": "744abbb245f4b80a3e40e7932a64cc594222a5d75f1281ed6df851a1cc0f9ea5",
+      "hypothesis": "outputs/whisper_small/archive/k/20261011T003059Z_d3e69bda/transcript.json",
+      "reference": "references/transcripts/2026_09_29 (KP).docx",
+      "reference_version": "teacher_docx_v1",
+      "reviewed": true,
+      "reviewer": "Instructor (source supplied by user)",
+      "review_method": "Instructor-provided transcript; body text extracted from DOCX without rewriting; not independently audio-reviewed by the assistant.",
+      "reference_sha256": "c4b2dc7cf3297d46a8b4399f19afa9633bf2d460a4d23a0bbda475c6dcde3441",
+      "reference_scope": "confirmed"
+    }
+  ]
+}

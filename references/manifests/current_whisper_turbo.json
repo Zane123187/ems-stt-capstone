@@ -1,0 +1,108 @@
+{
+  "items": [
+    {
+      "audio_id": "sample_01",
+      "audio_path": "audio/original/live_recording_2026-09-14 10-09-27.353607_0.wav",
+      "input_sha256": "63a3f108e719e6c9408d8b901a88f4dff87a7c83639d47c7f9bf5f56518dc05e",
+      "hypothesis": "outputs/whisper_turbo/no_previous_text/sample_01/20261102T161352Z_065ff12f/transcript.json",
+      "reference": "references/transcripts/2026_09_14 (AW).docx",
+      "reference_version": "teacher_docx_v1",
+      "reviewed": true,
+      "reviewer": "Instructor (source supplied by user)",
+      "review_method": "Instructor-provided transcript; body text extracted from DOCX without rewriting; not independently audio-reviewed by the assistant.",
+      "reference_sha256": "213a72605c417fd3de516a6826e6692d72414cd3e57022f8f126bd0bbbe76f20",
+      "reference_scope": "confirmed"
+    },
+    {
+      "audio_id": "chris",
+      "audio_path": "audio/original/2026_09_14 (Chris).wav",
+      "input_sha256": "c8ffaecb8734f049b26bfaf272f5898365728848c6a7375e6d160cbc1905142c",
+      "hypothesis": "outputs/whisper_turbo/no_previous_text/chris/20261102T161352Z_065ff12f/transcript.json",
+      "reference": "references/transcripts/2026_09_14 (CM).docx",
+      "reference_version": "teacher_docx_user_corrected_v4",
+      "reviewed": true,
+      "reviewer": "Instructor source with user corrections and approval",
+      "review_method": "Instructor-provided DOCX revised by user; user explicitly requested accepting this revision and removing the reference-scope flag. Confirmation is based on user approval, not independent audio review by the assistant.",
+      "reference_sha256": "93d75b1e53dfe76c877a52edd24f282a554ee290ee6e3ecda9f02b965ac4e31f",
+      "reference_scope": "confirmed"
+    },
+    {
+      "audio_id": "k",
+      "audio_path": "audio/original/2026_09_29 (K).wav",
+      "input_sha256": "744abbb245f4b80a3e40e7932a64cc594222a5d75f1281ed6df851a1cc0f9ea5",
+      "hypothesis": "outputs/whisper_turbo/no_previous_text/k/20261102T161352Z_065ff12f/transcript.json",
+      "reference": "references/transcripts/2026_09_29 (KP).docx",
+      "reference_version": "teacher_docx_v1",
+      "reviewed": true,
+      "reviewer": "Instructor (source supplied by user)",
+      "review_method": "Instructor-provided transcript; body text extracted from DOCX without rewriting; not independently audio-reviewed by the assistant.",
+      "reference_sha256": "c4b2dc7cf3297d46a8b4399f19afa9633bf2d460a4d23a0bbda475c6dcde3441",
+      "reference_scope": "confirmed"
+    },
+    {
+      "audio_id": "je",
+      "audio_path": "audio/original/2026_10_02 (JE).wav",
+      "input_sha256": "b375f7e34a02d504deadc48f2d9c4ee6f09fd7f13917e71b1c1c41c7557c9d25",
+      "hypothesis": "outputs/whisper_turbo/no_previous_text/je/20261102T161352Z_065ff12f/transcript.json",
+      "reference": "references/transcripts/2026_10_02 (JE).docx",
+      "reference_version": "user_supplied_je_v1",
+      "reference_sha256": "02f6e2fac204f9f21d72576e7c035e4ddbe26aa916cf263c818624e857f2c873",
+      "reviewed": true,
+      "reviewer": "Reference supplied by user",
+      "review_method": "User supplied this DOCX as the corresponding reference; no independent audio review by assistant.",
+      "reference_scope": "confirmed"
+    },
+    {
+      "audio_id": "cz",
+      "audio_path": "audio/original/2026_10_20 (CZ).wav",
+      "input_sha256": "80ce7eb78c40af356c18449ba4fdf1705ee35ff6f5df3d4703ae44092d044f47",
+      "hypothesis": "outputs/whisper_turbo/no_previous_text/cz/20261102T161352Z_065ff12f/transcript.json",
+      "reference": "references/transcripts/2026_10_20 (CZ).docx",
+      "reference_version": "user_supplied_2026_10_20_v1",
+      "reference_sha256": "2ae7af985f9a64fc0d838081711944c3aab4830a3ed5dd3f0f48d35da3f67419",
+      "reviewed": true,
+      "reviewer": "Reference document supplied by user",
+      "review_method": "User-supplied corresponding DOCX; scored verbatim. No independent audio review by the assistant.",
+      "reference_scope": "confirmed"
+    },
+    {
+      "audio_id": "dd",
+      "audio_path": "audio/original/2026_10_20 (DD).wav",
+      "input_sha256": "79d78844789cce095ae85f5d03e139e93ef98733638275db313a1a72c0765bcd",
+      "hypothesis": "outputs/whisper_turbo/no_previous_text/dd/20261102T161352Z_065ff12f/transcript.json",
+      "reference": "references/transcripts/2026_10_20 (DD).docx",
+      "reference_version": "user_supplied_2026_10_20_v1",
+      "reference_sha256": "f3a657e1e5772a29e9d563b8c386bec17ea76dfcfe184835eea5d31720c76833",
+      "reviewed": true,
+      "reviewer": "Reference document supplied by user",
+      "review_method": "User-supplied corresponding DOCX; scored verbatim. No independent audio review by the assistant.",
+      "reference_scope": "confirmed"
+    },
+    {
+      "audio_id": "jm",
+      "audio_path": "audio/original/2026_11_11 (JM).wav",
+      "input_sha256": "07a9e4c95d31c2de8dc4405e03e2a75aae09884e5bc2bc031bccf1a3002bdff3",
+      "hypothesis": "outputs/whisper_turbo/no_previous_text/jm/20261116T033346Z_5b397262/transcript.json",
+      "reference": "references/transcripts/2026_11_11 (JM).docx",
+      "reference_version": "user_supplied_2026_11_11_v1",
+      "reference_sha256": "fdc4785d196e403555a4c9d056b9de20767eecd2353a170ea54f71e37573030d",
+      "reviewed": true,
+      "reviewer": "Corresponding reference supplied by user",
+      "review_method": "User supplied the corresponding DOCX. Extracted verbatim; no independent listening or clinical validation by the assistant.",
+      "reference_scope": "confirmed"
+    },
+    {
+      "audio_id": "ac",
+      "audio_path": "audio/original/2026_11_11 (AC).wav",
+      "input_sha256": "f666f206a0843076bc70148436abb36f03a9de9188976610b0489be977968137",
+      "hypothesis": "outputs/whisper_turbo/no_previous_text/ac/20261116T033404Z_214975c5/transcript.json",
+      "reference": "references/transcripts/2026_11_11 (AC).docx",
+      "reference_version": "user_supplied_2026_11_11_v1",
+      "reference_sha256": "3dd3430b34e7032eb655bddc0e28f5becb28517994323f903fb3ac2cf0236f7e",
+      "reviewed": true,
+      "reviewer": "Corresponding reference supplied by user",
+      "review_method": "User supplied the corresponding DOCX. Extracted verbatim; no independent listening or clinical validation by the assistant.",
+      "reference_scope": "confirmed"
+    }
+  ]
+}
